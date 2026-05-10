@@ -1,62 +1,59 @@
-name: Landsat Downloader
+name: Landsat Download + Timelapse Auto
 
 on:
   schedule:
-    # 2 veces al dia: 10:00 y 20:00 UTC (mismos horarios que Copernicus)
-    - cron: "0 10 * * *"
-    - cron: "0 20 * * *"
+    - cron: '0 10 * * *'
+    - cron: '0 20 * * *'
   workflow_dispatch:
     inputs:
       dias:
-        description: "Dias atras a buscar (default: 2)"
+        description: 'Dias hacia atras'
         required: false
-        default: "2"
+        default: '2'
       volcan:
-        description: "Nombre exacto de un volcan especifico (opcional)"
+        description: 'Volcan especifico (dejar vacio para todos)'
         required: false
-        default: ""
+        default: ''
+
+permissions:
+  contents: write
 
 jobs:
-  descargar:
+  download-and-timelapse:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
     steps:
-      - name: Checkout repositorio
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 1
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v4
         with:
-          python-version: "3.11"
-          cache: "pip"
-
+          python-version: '3.11'
+          cache: 'pip'
       - name: Instalar dependencias
         run: pip install -r requirements.txt
-
       - name: Descargar imagenes Landsat
         run: |
           DIAS="${{ github.event.inputs.dias || '2' }}"
-          VOLCAN="${{ github.event.inputs.volcan }}"
-
+          VOLCAN="${{ github.event.inputs.volcan || '' }}"
           if [ -n "$VOLCAN" ]; then
             python landsat_downloader.py --dias "$DIAS" --volcan "$VOLCAN"
           else
             python landsat_downloader.py --dias "$DIAS"
           fi
-
-      - name: Commit y push de nuevas imagenes
+      - name: Generar timelapses automaticos
+        run: python timelapse_auto.py
+      - name: Commit y push
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-
+          git config user.name "LandsatBot"
+          git config user.email "landsat@volcano.cl"
           git add docs/
-          git diff --cached --quiet && echo "Sin cambios nuevos" && exit 0
-
-          FECHA=$(date -u +"%Y-%m-%d %H:%M UTC")
-          COUNT=$(git diff --cached --name-only | grep "\.png$" | wc -l)
-          git commit -m "landsat: $COUNT imagenes nuevas ($FECHA)"
-          git push
+          if git diff --quiet --staged; then echo "Sin cambios"; exit 0; fi
+          NUEVAS=$(git diff --staged --name-only docs/landsat | grep '_RGB.png' | wc -l)
+          git commit -m "landsat: ${NUEVAS} imagenes nuevas ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          for i in 1 2 3 4 5; do
+            git pull origin master --rebase -X ours || true
+            git add docs/ || true
+            git push origin master && exit 0
+            sleep $((i*2))
+          done
+          exit 1
