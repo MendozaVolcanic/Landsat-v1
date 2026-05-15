@@ -67,7 +67,8 @@ header p{color:#8b949e;font-size:.9em}
 .v-card:hover{border-color:#e67e22}
 .v-hdr{padding:4px 6px 8px;font-weight:bold;color:#e67e22;font-size:1em;display:flex;justify-content:space-between;align-items:baseline}
 .v-hdr .v-date{color:#8b949e;font-size:.78em;font-weight:normal}
-.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.cmp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+@media(max-width:700px){.cmp-grid{grid-template-columns:1fr}}
 .cmp-pane{background:#0d1117;border-radius:6px;padding:4px}
 .cmp-pane h5{color:#e67e22;font-size:.78em;margin:0 0 4px 4px;font-weight:bold}
 .cmp-pane img{width:100%;display:block;border-radius:4px;min-height:140px;background:#161b22}
@@ -194,10 +195,6 @@ select.fs-sel{background:#0d1117;color:#fff;border:1px solid #30363d;padding:6px
         <option value="Norte">Zona Norte</option><option value="Centro">Zona Centro</option>
         <option value="Sur" selected>Zona Sur</option><option value="Austral">Zona Austral</option>
       </select>
-      <span style="color:#8b949e;font-size:.82em">Comp. derecha:</span>
-      <select id="tipo-multi" class="fs-sel" onchange="loadMulti()">
-        <option value="SWIR">SWIR</option><option value="THERMAL" selected>THERMAL</option>
-      </select>
     </div>
     <button class="btn" onclick="toggleTiempalse()">Volver</button>
   </div>
@@ -211,10 +208,6 @@ select.fs-sel{background:#0d1117;color:#fff;border:1px solid #30363d;padding:6px
       <button class="btn" onclick="togglePersonalLista()">Lista</button>
       <button class="btn" onclick="selectAllPersonal()">Todo</button>
       <button class="btn" onclick="clearPersonal()">Limpiar</button>
-      <span style="color:#8b949e;font-size:.82em">Comp. derecha:</span>
-      <select id="tipo-personal" class="fs-sel" onchange="loadPersonal()">
-        <option value="SWIR">SWIR</option><option value="THERMAL" selected>THERMAL</option>
-      </select>
     </div>
     <button class="btn" onclick="togglePersonal()">Volver</button>
   </div>
@@ -225,10 +218,6 @@ select.fs-sel{background:#0d1117;color:#fff;border:1px solid #30363d;padding:6px
   <div class="fs-hdr">
     <div style="display:flex;align-items:center;gap:10px">
       <h2>14 Volcanes Mas Riesgosos (SERNAGEOMIN)</h2>
-      <span style="color:#8b949e;font-size:.82em">Comp. derecha:</span>
-      <select id="tipo-riesgosos" class="fs-sel" onchange="loadRiesgosos()">
-        <option value="SWIR">SWIR</option><option value="THERMAL" selected>THERMAL</option>
-      </select>
     </div>
     <button class="btn" onclick="toggleRiesgosos()">Volver</button>
   </div>
@@ -452,13 +441,12 @@ function toggleTiempalse(){
 }
 function loadMulti(){
   var zona=document.getElementById('zona-multi').value;
-  var tipo=document.getElementById('tipo-multi').value;
   var g=document.getElementById('multi-grid'); g.textContent='';
-  (VOLCANES_DATA[zona]||[]).forEach(function(v){g.appendChild(makeCard(v,tipo));});
+  (VOLCANES_DATA[zona]||[]).forEach(function(v){g.appendChild(makeCard(v));});
 }
 
-// Tarjeta comparacion: RGB (izq) + composite secundario (der) - PNG ultima fecha
-function makeCard(v,tipoSecundario){
+// Tarjeta comparacion: RGB + SWIR + THERMAL lado a lado - PNG ultima fecha
+function makeCard(v){
   var fechas=fechasData[v]||[];
   var ultima=fechas.length?fechas[fechas.length-1]:null;
   var card=document.createElement('div'); card.className='v-card';
@@ -469,7 +457,7 @@ function makeCard(v,tipoSecundario){
   hdr.appendChild(nm); hdr.appendChild(dt); card.appendChild(hdr);
 
   var grid=document.createElement('div'); grid.className='cmp-grid';
-  ['RGB',tipoSecundario].forEach(function(t){
+  ['RGB','SWIR','THERMAL'].forEach(function(t){
     var pane=document.createElement('div'); pane.className='cmp-pane';
     var h=document.createElement('h5'); h.textContent=t;
     pane.appendChild(h);
@@ -531,10 +519,9 @@ function clearPersonal(){
   renderPersonalChecks();
 }
 function loadPersonal(){
-  var tipo=document.getElementById('tipo-personal').value;
   var g=document.getElementById('personal-grid'); g.textContent='';
   var lista=personalSel.length?personalSel:RIESGOSOS.slice(0,6);
-  lista.forEach(function(v){g.appendChild(makeCard(v,tipo));});
+  lista.forEach(function(v){g.appendChild(makeCard(v));});
 }
 
 function toggleRiesgosos(){
@@ -542,9 +529,8 @@ function toggleRiesgosos(){
   if(document.body.classList.contains('riesgosos-mode')) loadRiesgosos();
 }
 function loadRiesgosos(){
-  var tipo=document.getElementById('tipo-riesgosos').value;
   var g=document.getElementById('riesgosos-grid'); g.textContent='';
-  RIESGOSOS.forEach(function(v){g.appendChild(makeCard(v,tipo));});
+  RIESGOSOS.forEach(function(v){g.appendChild(makeCard(v));});
 }
 
 function abrirPPTIndividual(){window.open('https://github.com/MendozaVolcanic/Landsat-v1/actions/workflows/ppt_individual.yml','_blank');}
