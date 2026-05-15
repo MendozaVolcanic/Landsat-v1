@@ -61,12 +61,17 @@ header p{color:#8b949e;font-size:.9em}
 #timelapse-fs,#personal-fs,#riesgosos-fs{display:none;position:fixed;top:0;left:0;width:100%;height:100vh;background:#0b0e14;z-index:2000;flex-direction:column;overflow-y:auto}
 .fs-hdr{background:#161b22;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #e67e22;position:sticky;top:0;z-index:2001;flex-wrap:wrap;gap:8px}
 .fs-hdr h2{color:#e67e22;margin:0;font-size:1.2em}
-.v-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:10px}
-.v-card{background:#161b22;border:1px solid #30363d;border-radius:8px;overflow:hidden;cursor:pointer}
+.v-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:12px}
+@media(max-width:900px){.v-grid{grid-template-columns:1fr}}
+.v-card{background:#161b22;border:1px solid #30363d;border-radius:8px;overflow:hidden;cursor:pointer;padding:8px}
 .v-card:hover{border-color:#e67e22}
-.v-hdr{background:#1f2937;padding:8px 12px;font-weight:bold;color:#e67e22;font-size:.88em;display:flex;justify-content:space-between}
-.v-img{width:100%;display:block;min-height:150px;background:#0d1117}
-.v-ftr{padding:5px 10px;font-size:.75em;color:#8b949e;background:#0d1117}
+.v-hdr{padding:4px 6px 8px;font-weight:bold;color:#e67e22;font-size:1em;display:flex;justify-content:space-between;align-items:baseline}
+.v-hdr .v-date{color:#8b949e;font-size:.78em;font-weight:normal}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.cmp-pane{background:#0d1117;border-radius:6px;padding:4px}
+.cmp-pane h5{color:#e67e22;font-size:.78em;margin:0 0 4px 4px;font-weight:bold}
+.cmp-pane img{width:100%;display:block;border-radius:4px;min-height:140px;background:#161b22}
+.cmp-pane .no-img{display:flex;align-items:center;justify-content:center;color:#555;font-size:.78em;min-height:140px}
 #personal-checks{background:#161b22;padding:8px 20px;border-bottom:1px solid #30363d;display:none;flex-wrap:wrap;gap:6px}
 .p-chk{display:flex;align-items:center;gap:4px;font-size:.82em;cursor:pointer}
 .p-chk input{accent-color:#e67e22}
@@ -189,8 +194,9 @@ select.fs-sel{background:#0d1117;color:#fff;border:1px solid #30363d;padding:6px
         <option value="Norte">Zona Norte</option><option value="Centro">Zona Centro</option>
         <option value="Sur" selected>Zona Sur</option><option value="Austral">Zona Austral</option>
       </select>
+      <span style="color:#8b949e;font-size:.82em">Comp. derecha:</span>
       <select id="tipo-multi" class="fs-sel" onchange="loadMulti()">
-        <option value="RGB">RGB</option><option value="SWIR">SWIR</option><option value="THERMAL">THERMAL</option>
+        <option value="SWIR">SWIR</option><option value="THERMAL" selected>THERMAL</option>
       </select>
     </div>
     <button class="btn" onclick="toggleTiempalse()">Volver</button>
@@ -205,8 +211,9 @@ select.fs-sel{background:#0d1117;color:#fff;border:1px solid #30363d;padding:6px
       <button class="btn" onclick="togglePersonalLista()">Lista</button>
       <button class="btn" onclick="selectAllPersonal()">Todo</button>
       <button class="btn" onclick="clearPersonal()">Limpiar</button>
-      <select id="tipo-personal" class="fs-sel">
-        <option value="RGB">RGB</option><option value="SWIR">SWIR</option><option value="THERMAL">THERMAL</option>
+      <span style="color:#8b949e;font-size:.82em">Comp. derecha:</span>
+      <select id="tipo-personal" class="fs-sel" onchange="loadPersonal()">
+        <option value="SWIR">SWIR</option><option value="THERMAL" selected>THERMAL</option>
       </select>
     </div>
     <button class="btn" onclick="togglePersonal()">Volver</button>
@@ -218,8 +225,9 @@ select.fs-sel{background:#0d1117;color:#fff;border:1px solid #30363d;padding:6px
   <div class="fs-hdr">
     <div style="display:flex;align-items:center;gap:10px">
       <h2>14 Volcanes Mas Riesgosos (SERNAGEOMIN)</h2>
+      <span style="color:#8b949e;font-size:.82em">Comp. derecha:</span>
       <select id="tipo-riesgosos" class="fs-sel" onchange="loadRiesgosos()">
-        <option value="RGB">RGB</option><option value="SWIR">SWIR</option><option value="THERMAL">THERMAL</option>
+        <option value="SWIR">SWIR</option><option value="THERMAL" selected>THERMAL</option>
       </select>
     </div>
     <button class="btn" onclick="toggleRiesgosos()">Volver</button>
@@ -375,18 +383,31 @@ function cargarAutoGIFs(){
   if(!curVolcan) return;
   var g=document.getElementById('tl-auto-grid'); g.textContent='';
   var tipos=[{t:'RGB',lbl:'RGB (B4-B3-B2)'},{t:'SWIR',lbl:'SWIR (B7-B6-B4)'},{t:'THERMAL',lbl:'THERMAL (B10)'}];
+  var fechas=fechasData[curVolcan]||[];
+  var ultima=fechas.length?fechas[fechas.length-1]:null;
   tipos.forEach(function(item){
     var t=item.t, lbl=item.lbl;
     var card=document.createElement('div'); card.className='tl-card';
     var h3=document.createElement('h3'); h3.textContent=lbl; card.appendChild(h3);
     var img=document.createElement('img');
-    img.src='timelapses_landsat/'+curVolcan+'_'+t+'.gif?t='+Date.now();
     img.alt=t; img.title='Click para ver este composite';
-    img.onerror=function(){card.style.opacity='.4';};
-    img.onclick=(function(ct){return function(){setTipo(ct);};})(t);
-    card.appendChild(img);
+    img.src='timelapses_landsat/'+curVolcan+'_'+t+'.gif?t='+Date.now();
     var info=document.createElement('div'); info.className='tl-info';
     info.textContent='Ultimos 30 dias -- '+curVolcan+' -- Landsat 8/9 C2L2';
+    img.onload=function(){ /* GIF OK */ };
+    img.onerror=(function(ul,tipo,inf){return function(){
+      // GIF no existe (volcan sin imagenes recientes). Fallback: ultima PNG.
+      img.onerror=function(){img.style.display='none';};
+      if(ul){
+        img.src='landsat/'+curVolcan+'/'+ul+'_'+tipo+'.png';
+        inf.textContent='Sin timelapse reciente -- ultima imagen: '+ul;
+      } else {
+        img.style.display='none';
+        inf.textContent='Sin imagenes para '+curVolcan;
+      }
+    };})(ultima,t,info);
+    img.onclick=(function(ct){return function(){setTipo(ct);};})(t);
+    card.appendChild(img);
     card.appendChild(info);
     g.appendChild(card);
   });
@@ -433,33 +454,42 @@ function loadMulti(){
   var zona=document.getElementById('zona-multi').value;
   var tipo=document.getElementById('tipo-multi').value;
   var g=document.getElementById('multi-grid'); g.textContent='';
-  (VOLCANES_DATA[zona]||[]).forEach(function(v){g.appendChild(makeCard(v,tipo,true));});
+  (VOLCANES_DATA[zona]||[]).forEach(function(v){g.appendChild(makeCard(v,tipo));});
 }
 
-function makeCard(v,tipo,usaGIF){
+// Tarjeta comparacion: RGB (izq) + composite secundario (der) - PNG ultima fecha
+function makeCard(v,tipoSecundario){
   var fechas=fechasData[v]||[];
   var ultima=fechas.length?fechas[fechas.length-1]:null;
   var card=document.createElement('div'); card.className='v-card';
   var hdr=document.createElement('div'); hdr.className='v-hdr';
   var nm=document.createElement('span'); nm.textContent=v;
-  var dt=document.createElement('span'); dt.textContent=ultima||'sin imagen';
+  var dt=document.createElement('span'); dt.className='v-date';
+  dt.textContent=ultima||'sin imagen';
   hdr.appendChild(nm); hdr.appendChild(dt); card.appendChild(hdr);
-  var img=document.createElement('img');
-  img.className='v-img'; img.loading='lazy'; img.alt=v;
-  if(usaGIF){
-    img.src='timelapses_landsat/'+v+'_'+tipo+'.gif';
-    img.onerror=(function(ul,tp){return function(){
-      if(ul){img.src='landsat/'+v+'/'+ul+'_'+tp+'.png';}
-      img.onerror=null;
-    };})(ultima,tipo);
-  } else if(ultima){
-    img.src='landsat/'+v+'/'+ultima+'_'+tipo+'.png';
-    img.onerror=function(){img.style.background='#161b22';img.style.minHeight='100px';};
-  }
-  card.appendChild(img);
-  var ftr=document.createElement('div'); ftr.className='v-ftr';
-  ftr.textContent=tipo+' -- Landsat 8/9';
-  card.appendChild(ftr);
+
+  var grid=document.createElement('div'); grid.className='cmp-grid';
+  ['RGB',tipoSecundario].forEach(function(t){
+    var pane=document.createElement('div'); pane.className='cmp-pane';
+    var h=document.createElement('h5'); h.textContent=t;
+    pane.appendChild(h);
+    if(ultima){
+      var img=document.createElement('img');
+      img.loading='lazy'; img.alt=v+' '+t;
+      img.src='landsat/'+v+'/'+ultima+'_'+t+'.png';
+      img.onerror=(function(p){return function(){
+        p.removeChild(img);
+        var no=document.createElement('div'); no.className='no-img';
+        no.textContent='No disponible'; p.appendChild(no);
+      };})(pane);
+      pane.appendChild(img);
+    } else {
+      var no=document.createElement('div'); no.className='no-img';
+      no.textContent='Sin imagenes'; pane.appendChild(no);
+    }
+    grid.appendChild(pane);
+  });
+  card.appendChild(grid);
   card.onclick=(function(vv){return function(){
     document.body.classList.remove('timelapse-mode','personal-mode','riesgosos-mode');
     loadVolcanoByName(vv);
@@ -504,7 +534,7 @@ function loadPersonal(){
   var tipo=document.getElementById('tipo-personal').value;
   var g=document.getElementById('personal-grid'); g.textContent='';
   var lista=personalSel.length?personalSel:RIESGOSOS.slice(0,6);
-  lista.forEach(function(v){g.appendChild(makeCard(v,tipo,true));});
+  lista.forEach(function(v){g.appendChild(makeCard(v,tipo));});
 }
 
 function toggleRiesgosos(){
@@ -514,7 +544,7 @@ function toggleRiesgosos(){
 function loadRiesgosos(){
   var tipo=document.getElementById('tipo-riesgosos').value;
   var g=document.getElementById('riesgosos-grid'); g.textContent='';
-  RIESGOSOS.forEach(function(v){g.appendChild(makeCard(v,tipo,true));});
+  RIESGOSOS.forEach(function(v){g.appendChild(makeCard(v,tipo));});
 }
 
 function abrirPPTIndividual(){window.open('https://github.com/MendozaVolcanic/Landsat-v1/actions/workflows/ppt_individual.yml','_blank');}
