@@ -95,6 +95,7 @@ select.fs-sel{background:#0d1117;color:#fff;border:1px solid #30363d;padding:6px
     <button class="btn" style="background:#da3633" onclick="toggleTiempalse()">Mapa Multi-Volcan</button>
     <button class="btn" style="background:#6e40c9" onclick="togglePersonal()">Monitoreo Personal</button>
     <button class="btn" style="background:#b45309" onclick="toggleRiesgosos()">14 Riesgosos</button>
+    <a class="btn" style="background:#2ea043;font-size:.75em;text-decoration:none;display:inline-block" href="gif_builder.html" target="_blank">Constructor GIF</a>
     <button class="btn" style="background:#238636;font-size:.75em" onclick="abrirPPTIndividual()">PPT Individual</button>
     <button class="btn" style="background:#2ea043;font-size:.75em" onclick="abrirPPTCompleto()">PPT Completo</button>
     <button class="btn" style="background:#1f2937;border:1px solid #e67e22" onclick="toggleFullscreen()">Pantalla Completa</button>
@@ -282,7 +283,7 @@ function loadVolcanoByName(v){
   document.getElementById('img-volcan-lbl').textContent=v;
   document.getElementById('m-v').textContent=v;
   updateTimeline();
-  var fechas=fechasData[v]||[];
+  var fechas=(fechasData[v]||[]).slice().sort();
   if(fechas.length) loadImage(v,fechas[fechas.length-1],curTipo);
   cargarAutoGIFs();
 }
@@ -297,7 +298,8 @@ function setTipo(t){
 
 function updateTimeline(){
   var c=document.getElementById('tl-dates'); c.textContent='';
-  var fechas=(fechasData[curVolcan]||[]).slice().reverse();
+  // Newest primero - ordenamos asc luego reverse para que sea independiente del JSON
+  var fechas=(fechasData[curVolcan]||[]).slice().sort().reverse();
   if(!fechas.length){
     var s=document.createElement('span'); s.style.color='#555';
     s.textContent='Sin imagenes'; c.appendChild(s); return;
@@ -372,7 +374,7 @@ function cargarAutoGIFs(){
   if(!curVolcan) return;
   var g=document.getElementById('tl-auto-grid'); g.textContent='';
   var tipos=[{t:'RGB',lbl:'RGB (B4-B3-B2)'},{t:'SWIR',lbl:'SWIR (B7-B6-B4)'},{t:'THERMAL',lbl:'THERMAL (B10)'}];
-  var fechas=fechasData[curVolcan]||[];
+  var fechas=(fechasData[curVolcan]||[]).slice().sort();
   var ultima=fechas.length?fechas[fechas.length-1]:null;
   tipos.forEach(function(item){
     var t=item.t, lbl=item.lbl;
@@ -448,7 +450,9 @@ function loadMulti(){
 // Tarjeta comparacion: RGB + SWIR + THERMAL lado a lado - PNG ultima fecha
 function makeCard(v){
   var fechas=fechasData[v]||[];
-  var ultima=fechas.length?fechas[fechas.length-1]:null;
+  // JSON ya viene ordenado desc (newest first), pero ordenamos defensivamente
+  var ord=fechas.slice().sort();
+  var ultima=ord.length?ord[ord.length-1]:null;
   var card=document.createElement('div'); card.className='v-card';
   var hdr=document.createElement('div'); hdr.className='v-hdr';
   var nm=document.createElement('span'); nm.textContent=v;
