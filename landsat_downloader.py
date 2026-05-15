@@ -273,15 +273,48 @@ def actualizar_metadata(volcano_name, date_str, item, composites_ok):
 # ============================================
 # INDICE DE FECHAS DISPONIBLES
 # ============================================
-def actualizar_fechas_json(fechas_por_volcan):
+def generar_json_fechas_disponibles_landsat():
     """
-    Escribe docs/fechas_disponibles_landsat.json
-    Formato compatible con el dashboard de Copernicus-v1.
+    Escanea docs/landsat/<volcan>/ y escribe docs/fechas_disponibles_landsat.json
+    con TODAS las fechas presentes en disco por volcan. Hace disk scan completo
+    (no depende de lo que se proceso en este run), asi corridas parciales con
+    --volcan X o --test no destruyen el indice global.
+
+    Formato:
+      { "Villarrica": ["2026-03-16", "2026-03-23", ...], ... }
+    Fechas en orden ascendente para compatibilidad con la Sala de Monitoreo
+    de Copernicus-v1 (mismo formato que fechas_disponibles_copernicus.json).
     """
+    base_dir = os.path.join("docs", "landsat")
+    if not os.path.isdir(base_dir):
+        log.warning(f"{base_dir} no existe, no se genera indice")
+        return
+
+    resultado = {}
+    for volcan in sorted(os.listdir(base_dir)):
+        vol_dir = os.path.join(base_dir, volcan)
+        if not os.path.isdir(vol_dir):
+            continue
+        fechas = set()
+        for f in Path(vol_dir).glob("*_RGB.png"):
+            fecha = f.stem.split("_")[0]
+            if len(fecha) == 10:  # YYYY-MM-DD
+                fechas.add(fecha)
+        if fechas:
+            resultado[volcan] = sorted(fechas)
+
+    os.makedirs("docs", exist_ok=True)
     ruta = os.path.join("docs", "fechas_disponibles_landsat.json")
     with open(ruta, "w", encoding="utf-8") as f:
-        json.dump(fechas_por_volcan, f, ensure_ascii=False, indent=2)
-    log.info(f"Indice actualizado: {ruta}")
+        json.dump(resultado, f, ensure_ascii=False, indent=2)
+
+    total = sum(len(v) for v in resultado.values())
+    log.info(f"Indice generado: {ruta} ({len(resultado)} volcanes, {total} fechas)")
+
+
+# Alias retrocompatible (codigo antiguo importaba este nombre)
+def actualizar_fechas_json(_=None):
+    generar_json_fechas_disponibles_landsat()
 
 
 # ============================================
@@ -436,7 +469,6 @@ def main():
         sys.exit(1)
 
     # Procesar cada volcan
-    fechas_por_volcan = {}
     ok = 0
     errores = 0
 
@@ -444,13 +476,6 @@ def main():
         log.info(f"\n[{i}/{len(volcanes)}] {nombre}")
         try:
             nuevas = procesar_volcan(catalog, nombre, datos, fecha_inicio, fecha_fin)
-            # Recopilar todas las fechas existentes para el JSON
-            base = os.path.join("docs", "landsat", nombre)
-            if os.path.isdir(base):
-                fechas_existentes = sorted(set(
-                    f.stem[:10] for f in Path(base).glob("*_RGB.png")
-                ), reverse=True)
-                fechas_por_volcan[nombre] = fechas_existentes
             if nuevas:
                 ok += 1
             # Limpiar imagenes antiguas
@@ -460,14 +485,13 @@ def main():
             errores += 1
             continue
 
-    # Actualizar indice JSON
-    os.makedirs("docs", exist_ok=True)
-    actualizar_fechas_json(fechas_por_volcan)
+    # Indice JSON: disk scan completo (no solo lo procesado en este run).
+    # Asi corridas parciales --volcan X / --test no destruyen el indice.
+    generar_json_fechas_disponibles_landsat()
 
     # Resumen
     log.info(f"\n{'='*50}")
     log.info(f"Completado: {ok} volcanes con nuevas imagenes, {errores} errores")
-    log.info(f"Total volcanes con datos: {len(fechas_por_volcan)}")
     log.info(f"{'='*50}")
 
 
