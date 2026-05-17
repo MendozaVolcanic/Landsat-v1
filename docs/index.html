@@ -91,14 +91,31 @@ select.fs-sel{background:#0d1117;color:#fff;border:1px solid #30363d;padding:6px
     <strong>Sistema:</strong>
     <span style="background:#2ea043;color:#fff;padding:3px 10px;border-radius:12px;font-weight:bold">Operativo</span>
   </div>
-  <div style="display:flex;gap:6px;flex-wrap:wrap">
-    <button class="btn" style="background:#da3633" onclick="toggleTiempalse()">Mapa Multi-Volcan</button>
-    <button class="btn" style="background:#6e40c9" onclick="togglePersonal()">Monitoreo Personal</button>
-    <button class="btn" style="background:#b45309" onclick="toggleRiesgosos()">14 Riesgosos</button>
-    <a class="btn" style="background:#2ea043;font-size:.75em;text-decoration:none;display:inline-block" href="gif_builder.html" target="_blank">Constructor GIF</a>
-    <button class="btn" style="background:#238636;font-size:.75em" onclick="abrirPPTIndividual()">PPT Individual</button>
-    <button class="btn" style="background:#2ea043;font-size:.75em" onclick="abrirPPTCompleto()">PPT Completo</button>
-    <button class="btn" style="background:#1f2937;border:1px solid #e67e22" onclick="toggleFullscreen()">Pantalla Completa</button>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+    <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+      <span style="color:#8b949e;font-size:.78em;align-self:center;margin-right:4px">Vistas:</span>
+      <button class="btn" style="background:#da3633" onclick="toggleTiempalse()">&#127755; Multi-Volcan</button>
+      <button class="btn" style="background:#6e40c9" onclick="togglePersonal()">&#11088; Personal</button>
+      <button class="btn" style="background:#b45309" onclick="toggleRiesgosos()">&#9888;&#65039; 14 Riesgosos</button>
+    </div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;border-left:1px solid #30363d;padding-left:10px">
+      <span style="color:#8b949e;font-size:.78em;align-self:center;margin-right:4px">PPT/GIF:</span>
+      <a class="btn" style="background:#2ea043;font-size:.78em;text-decoration:none;display:inline-block" href="gif_builder.html" target="_blank">&#127916; Constructor GIF</a>
+      <a class="btn" style="background:#16a34a;font-size:.78em;text-decoration:none;display:inline-block" href="ppt_builder.html" target="_blank">&#127912; Constructor PPT</a>
+      <button class="btn" style="background:#238636;font-size:.78em" onclick="abrirPPTIndividual()">&#128202; PPT Individual</button>
+      <button class="btn" style="background:#2ea043;font-size:.78em" onclick="abrirPPTCompleto()">&#128218; PPT Completo</button>
+    </div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;border-left:1px solid #30363d;padding-left:10px">
+      <span style="color:#8b949e;font-size:.78em;align-self:center;margin-right:4px">Analisis:</span>
+      <a class="btn" style="background:#7c3aed;font-size:.78em;text-decoration:none;display:inline-block" href="change_detection.html" target="_blank">&#128270; Cambios</a>
+      <a class="btn" style="background:#0e7490;font-size:.78em;text-decoration:none;display:inline-block" href="revision_volcanes.html" target="_blank">&#128205; Revisi&oacute;n coords</a>
+      <a class="btn" style="background:#475569;font-size:.78em;text-decoration:none;display:inline-block" href="ayuda.html">&#128214; Ayuda</a>
+    </div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;border-left:1px solid #30363d;padding-left:10px">
+      <span style="color:#8b949e;font-size:.78em;align-self:center;margin-right:4px">Visores:</span>
+      <a class="btn" style="background:#0969da;font-size:.78em;text-decoration:none;display:inline-block" href="https://mendozavolcanic.github.io/Copernicus-v1/" target="_blank" rel="noopener">&#128752;&#65039; Dashboard Copernicus</a>
+      <button class="btn" style="background:#1f2937;border:1px solid #e67e22" onclick="toggleFullscreen()">&#9166; Pantalla Completa</button>
+    </div>
   </div>
   <div style="font-size:.82em;color:#8b949e">Ultima act.: <span id="last-update">Cargando...</span></div>
 </div>
@@ -246,9 +263,40 @@ document.addEventListener('DOMContentLoaded',function(){
     var primero=(VOLCANES_DATA["Sur"]||[])[0];
     if(primero) loadVolcanoByName(primero);
     cargarAutoGIFs();
+    actualizarUltimaActualizacion();
   });
-  document.getElementById('last-update').textContent=new Date().toLocaleDateString('es-CL');
 });
+
+function actualizarUltimaActualizacion(){
+  var el=document.getElementById('last-update');
+  if(!el) return;
+  var maxFecha=null;
+  for(var v in fechasData){
+    var arr=fechasData[v];
+    if(!arr||!arr.length) continue;
+    for(var i=0;i<arr.length;i++){
+      if(!maxFecha||arr[i]>maxFecha) maxFecha=arr[i];
+    }
+  }
+  if(!maxFecha){ el.textContent='Sin datos'; return; }
+  // delta en dias usando UTC midnight
+  var parts=maxFecha.split('-');
+  var fechaUTC=Date.UTC(parseInt(parts[0],10),parseInt(parts[1],10)-1,parseInt(parts[2],10));
+  var hoy=new Date();
+  var hoyUTC=Date.UTC(hoy.getUTCFullYear(),hoy.getUTCMonth(),hoy.getUTCDate());
+  var deltaDias=Math.floor((hoyUTC-fechaUTC)/86400000);
+  var sufijo,color;
+  if(deltaDias<=0){ sufijo='hoy'; color='#3fb950'; }
+  else if(deltaDias===1){ sufijo='ayer'; color='#3fb950'; }
+  else if(deltaDias<=3){ sufijo='hace '+deltaDias+' dias'; color='#d29922'; }
+  else { sufijo='hace '+deltaDias+' dias'; color='#8b949e'; }
+  // Construir sin innerHTML interpolado
+  el.textContent='';
+  var span=document.createElement('span');
+  span.style.color=color;
+  span.textContent=maxFecha+' · '+sufijo;
+  el.appendChild(span);
+}
 
 function fetchFechas(){
   return fetch('fechas_disponibles_landsat.json?t='+Date.now())
