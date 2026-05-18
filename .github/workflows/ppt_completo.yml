@@ -37,6 +37,8 @@ jobs:
           FECHA_INICIO: ${{ github.event.inputs.fecha_inicio }}
           FECHA_FIN: ${{ github.event.inputs.fecha_fin }}
         run: python ppt_generator.py
+      - name: Regenerar manifest GIFs PPT
+        run: python scripts/generar_manifest_gifs.py
       - name: Publicar PPT combinado en Releases
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

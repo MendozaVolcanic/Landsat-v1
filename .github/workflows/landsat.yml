@@ -42,6 +42,8 @@ jobs:
           fi
       - name: Generar timelapses automaticos
         run: python timelapse_auto.py
+      - name: Regenerar manifest GIFs PPT
+        run: python scripts/generar_manifest_gifs.py
       - name: Commit y push
         run: |
           git config user.name "LandsatBot"

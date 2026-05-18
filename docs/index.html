@@ -102,8 +102,6 @@ select.fs-sel{background:#0d1117;color:#fff;border:1px solid #30363d;padding:6px
       <span style="color:#8b949e;font-size:.78em;align-self:center;margin-right:4px">PPT/GIF:</span>
       <a class="btn" style="background:#2ea043;font-size:.78em;text-decoration:none;display:inline-block" href="gif_builder.html" target="_blank">&#127916; Constructor GIF</a>
       <a class="btn" style="background:#16a34a;font-size:.78em;text-decoration:none;display:inline-block" href="ppt_builder.html" target="_blank">&#127912; Constructor PPT</a>
-      <button class="btn" style="background:#238636;font-size:.78em" onclick="abrirPPTIndividual()">&#128202; PPT Individual</button>
-      <button class="btn" style="background:#2ea043;font-size:.78em" onclick="abrirPPTCompleto()">&#128218; PPT Completo</button>
     </div>
     <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;border-left:1px solid #30363d;padding-left:10px">
       <span style="color:#8b949e;font-size:.78em;align-self:center;margin-right:4px">Analisis:</span>
@@ -585,8 +583,6 @@ function loadRiesgosos(){
   RIESGOSOS.forEach(function(v){g.appendChild(makeCard(v));});
 }
 
-function abrirPPTIndividual(){window.open('https://github.com/MendozaVolcanic/Landsat-v1/actions/workflows/ppt_individual.yml','_blank');}
-function abrirPPTCompleto(){window.open('https://github.com/MendozaVolcanic/Landsat-v1/actions/workflows/ppt_completo.yml','_blank');}
 function toggleFullscreen(){
   if(!document.fullscreenElement) document.documentElement.requestFullscreen().catch(function(){});
   else document.exitFullscreen();

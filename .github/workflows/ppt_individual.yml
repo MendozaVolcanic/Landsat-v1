@@ -85,11 +85,13 @@ jobs:
           FECHA_INICIO: ${{ github.event.inputs.fecha_inicio }}
           FECHA_FIN: ${{ github.event.inputs.fecha_fin }}
         run: python ppt_generator.py
+      - name: Regenerar manifest GIFs PPT
+        run: python scripts/generar_manifest_gifs.py
       - name: Commit
         run: |
           git config user.name "PPTLandsatBot"
           git config user.email "ppt@landsat.cl"
-          git add "docs/landsat/${{ github.event.inputs.volcan }}/" || true
+          git add "docs/landsat/${{ github.event.inputs.volcan }}/" docs/timelapses_ppt_manifest.json || true
           if git diff --quiet --staged; then echo "Sin archivos"; exit 0; fi
           git commit -m "PPT Landsat: ${{ github.event.inputs.volcan }} (${{ github.event.inputs.fecha_inicio }} a ${{ github.event.inputs.fecha_fin }})"
           for i in 1 2 3 4 5; do

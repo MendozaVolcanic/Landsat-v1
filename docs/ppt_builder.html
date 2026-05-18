@@ -327,62 +327,52 @@ function limpiarPpt() {
 }
 
 // ============================================================
-// CARGA: detectar GIFs disponibles
+// CARGA: detectar GIFs disponibles (lee manifest pre-generado)
 // ============================================================
-// Convención: <Volcan>_RGB_YYYY-MM-DD_YYYY-MM-DD.gif y <Volcan>_SWIR_YYYY-MM-DD_YYYY-MM-DD.gif
+// FIX 2026-05-17: antes adivinabamos nombres de GIF tipo
+// <Volcan>_RGB_<desde>_<hasta>.gif basados en el filtro de UI, pero el cron
+// genera GIFs con rangos arbitrarios (el rango de fechas reales del periodo
+// procesado, no el del filtro). Resultado: rara vez encontraba un match.
+//
+// Ahora leemos docs/timelapses_ppt_manifest.json, generado por
+// scripts/generar_manifest_gifs.py al final del cron landsat.yml. Ese JSON
+// tiene los nombres exactos de los GIFs en disco.
 async function detectarGifs() {
-  setProgreso(0, 'Detectando GIFs disponibles...');
+  setProgreso(0, 'Cargando manifest de GIFs...');
   disponibles = {};
-  let count = 0;
-  let fechasJson;
+
+  let manifest = {};
   try {
-    const r = await fetch('fechas_disponibles_landsat.json?t=' + Date.now());
-    fechasJson = await r.json();
+    const r = await fetch('timelapses_ppt_manifest.json?t=' + Date.now());
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    manifest = await r.json();
   } catch (e) {
-    log('Error cargando fechas_disponibles_landsat.json: ' + e, 'err');
+    log('Error cargando timelapses_ppt_manifest.json: ' + e + '. Si nunca corrio el cron, dispara manualmente PPT Individual o PPT Completo desde GitHub Actions para generar GIFs.', 'err');
+    setProgreso(100, 'Sin manifest');
+    setTimeout(() => document.getElementById('progreso').style.display = 'none', 700);
     return;
   }
 
+  // Filtro opcional por fechas del UI: solo descarta GIFs cuyo rango no
+  // intersecta con el rango pedido.
   const desde = document.getElementById('fecha-desde').value;
   const hasta = document.getElementById('fecha-hasta').value;
 
   for (const v of VOLCANES) {
-    count++;
-    setProgreso(100*count/VOLCANES.length, `Detectando ${v}...`);
-    const fechas = (fechasJson[v] || []).filter(f => f >= desde && f <= hasta).sort();
-    if (fechas.length < 2) continue;
-
-    // Probar nombres exactos de GIF en orden de probabilidad:
-    // 1) rango exacto del filtro [primera_fecha_disponible, ultima_fecha_disponible]
-    const candidatos = [
-      [fechas[0], fechas[fechas.length-1]]
-    ];
-    // 2) fallback: primer y último día del mes de "hasta"
-    const [yy,mm] = hasta.split('-');
-    candidatos.push([`${yy}-${mm}-01`, hasta]);
-
-    let encontrado = null;
-    for (const [d1, d2] of candidatos) {
-      const rgbPath  = `landsat/${encodeURIComponent(v)}/timelapses_ppt/${encodeURIComponent(v + '_RGB_' + d1 + '_' + d2 + '.gif')}`;
-      const swirPath = `landsat/${encodeURIComponent(v)}/timelapses_ppt/${encodeURIComponent(v + '_SWIR_' + d1 + '_' + d2 + '.gif')}`;
-      const okRgb = await existeArchivo(rgbPath);
-      if (!okRgb) continue;
-      const okSwir = await existeArchivo(swirPath);
-      if (!okSwir) continue;
-      encontrado = { rgb: rgbPath, swir: swirPath, desde: d1, hasta: d2 };
-      break;
-    }
-    if (encontrado) disponibles[v] = encontrado;
+    const e = manifest[v];
+    if (!e) continue;
+    if (desde && e.hasta < desde) continue;
+    if (hasta && e.desde > hasta) continue;
+    disponibles[v] = {
+      rgb: e.rgb,
+      swir: e.swir,
+      desde: e.desde,
+      hasta: e.hasta,
+    };
   }
-  setProgreso(100, `Detección completada (${Object.keys(disponibles).length}/${VOLCANES.length})`);
-  setTimeout(() => document.getElementById('progreso').style.display = 'none', 700);
-}
 
-async function existeArchivo(url) {
-  try {
-    const r = await fetch(url, { method: 'HEAD', cache: 'no-store' });
-    return r.ok;
-  } catch { return false; }
+  setProgreso(100, `Deteccion completada (${Object.keys(disponibles).length}/${VOLCANES.length})`);
+  setTimeout(() => document.getElementById('progreso').style.display = 'none', 700);
 }
 
 // ============================================================
