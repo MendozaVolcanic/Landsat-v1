@@ -12,8 +12,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232088": 4,
-    "232089": 53,
-    "233088": 57
+    "232089": 54,
+    "233088": 58
    }
   },
   "Antuco": {
@@ -24,8 +24,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232086": 57,
-    "233086": 57
+    "232086": 58,
+    "233086": 58
    }
   },
   "Calbuco": {
@@ -36,8 +36,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232089": 57,
-    "233089": 58
+    "232089": 58,
+    "233089": 59
    }
   },
   "Callaqui": {
@@ -50,8 +50,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232086": 4,
-    "232087": 53,
-    "233086": 57
+    "232087": 54,
+    "233086": 58
    }
   },
   "Carran - Los Venados": {
@@ -62,8 +62,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232088": 57,
-    "233088": 57
+    "232088": 58,
+    "233088": 58
    }
   },
   "Cay": {
@@ -73,7 +73,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "232091": 57
+    "232091": 58
    }
   },
   "Chaiten": {
@@ -84,8 +84,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232090": 57,
-    "233090": 57
+    "232090": 58,
+    "233090": 58
    }
   },
   "Copahue": {
@@ -96,8 +96,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232086": 57,
-    "233086": 57
+    "232086": 58,
+    "233086": 58
    }
   },
   "Corcovado": {
@@ -108,8 +108,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232090": 57,
-    "233090": 57
+    "232090": 58,
+    "233090": 58
    }
   },
   "Descabezado Grande": {
@@ -121,9 +121,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232085": 57,
+    "232085": 58,
     "233084": 4,
-    "233085": 53
+    "233085": 54
    }
   },
   "Guallatiri": {
@@ -144,8 +144,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232089": 57,
-    "233089": 57
+    "232089": 58,
+    "233089": 58
    }
   },
   "Hudson": {
@@ -157,7 +157,7 @@
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
     "231092": 51,
-    "232092": 53
+    "232092": 54
    }
   },
   "Huequi": {
@@ -170,8 +170,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232089": 5,
-    "232090": 52,
-    "233089": 57
+    "232090": 53,
+    "233089": 58
    }
   },
   "Irruputuncu": {
@@ -202,8 +202,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232085": 57,
-    "233085": 57
+    "232085": 58,
+    "233085": 58
    }
   },
   "Lanin": {
@@ -217,7 +217,7 @@
    "revisita_dias_nominal": 2.0,
    "escenas_por_huella": {
     "232087": 5,
-    "232088": 52,
+    "232088": 53,
     "233087": 25,
     "233088": 8
    }
@@ -229,7 +229,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "233076": 60
+    "233076": 61
    }
   },
   "Llaima": {
@@ -240,8 +240,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232087": 57,
-    "233087": 57
+    "232087": 58,
+    "233087": 58
    }
   },
   "Lonquimay": {
@@ -253,9 +253,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232087": 57,
+    "232087": 58,
     "233086": 4,
-    "233087": 53
+    "233087": 54
    }
   },
   "Maca": {
@@ -268,7 +268,7 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232091": 10,
-    "232092": 11,
+    "232092": 12,
     "233091": 38
    }
   },
@@ -281,9 +281,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232091": 57,
+    "232091": 58,
     "233090": 3,
-    "233091": 54
+    "233091": 55
    }
   },
   "Mentolat": {
@@ -294,8 +294,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232091": 57,
-    "233091": 57
+    "232091": 58,
+    "233091": 58
    }
   },
   "Michinmahuida": {
@@ -307,9 +307,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232090": 57,
+    "232090": 58,
     "233089": 4,
-    "233090": 53
+    "233090": 54
    }
   },
   "Mocho-Choshuenco": {
@@ -320,8 +320,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232088": 57,
-    "233088": 57
+    "232088": 58,
+    "233088": 58
    }
   },
   "Nevado de Longavi": {
@@ -333,7 +333,7 @@
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
     "232085": 28,
-    "233085": 57
+    "233085": 58
    }
   },
   "Nevados de Chillan": {
@@ -343,7 +343,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "233086": 29
+    "233086": 30
    }
   },
   "Ollague": {
@@ -353,7 +353,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "233075": 57
+    "233075": 58
    }
   },
   "Osorno": {
@@ -365,9 +365,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232089": 57,
+    "232089": 58,
     "233088": 4,
-    "233089": 53
+    "233089": 54
    }
   },
   "Parinacota": {
@@ -394,8 +394,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232084": 4,
-    "232085": 53,
-    "233084": 57
+    "232085": 54,
+    "233084": 58
    }
   },
   "Puyehue - Cordon Caulle": {
@@ -406,8 +406,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232088": 57,
-    "233088": 57
+    "232088": 58,
+    "233088": 58
    }
   },
   "Quetrupillan": {
@@ -420,8 +420,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232087": 5,
-    "232088": 52,
-    "233087": 57
+    "232088": 53,
+    "233087": 58
    }
   },
   "San Jose": {
@@ -434,8 +434,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232083": 6,
-    "232084": 51,
-    "233083": 57
+    "232084": 52,
+    "233083": 58
    }
   },
   "San Pedro": {
@@ -447,7 +447,7 @@
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
     "001075": 6,
-    "233075": 57
+    "233075": 58
    }
   },
   "Sollipulli": {
@@ -458,8 +458,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232087": 57,
-    "233087": 57
+    "232087": 58,
+    "233087": 58
    }
   },
   "Taapaca": {
@@ -482,8 +482,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232085": 57,
-    "233085": 57
+    "232085": 58,
+    "233085": 58
    }
   },
   "Tinguiririca": {
@@ -494,8 +494,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232084": 57,
-    "233084": 57
+    "232084": 58,
+    "233084": 58
    }
   },
   "Tupungatito": {
@@ -506,8 +506,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232083": 57,
-    "233083": 57
+    "232083": 58,
+    "233083": 58
    }
   },
   "Villarrica": {
@@ -520,8 +520,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232087": 3,
-    "232088": 53,
-    "233087": 56
+    "232088": 54,
+    "233087": 57
    }
   },
   "Yate": {
@@ -532,8 +532,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232089": 57,
-    "233089": 57
+    "232089": 58,
+    "233089": 58
    }
   }
  }
