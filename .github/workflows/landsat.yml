@@ -23,6 +23,12 @@ on:
         description: 'Volcan especifico (dejar vacio para todos)'
         required: false
         default: ''
+      modo:
+        description: 'completo = descarga siempre; vigilar = solo si M2M ve escenas nuevas (lo usa cron-job.org, ver CRON_EXTERNO.md)'
+        required: false
+        default: 'completo'
+        type: choice
+        options: [completo, vigilar]
 
 permissions:
   contents: write
@@ -58,14 +64,17 @@ jobs:
           USGS_USERNAME: ${{ secrets.USGS_USERNAME }}
           USGS_M2M_TOKEN: ${{ secrets.USGS_M2M_TOKEN }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          # 2026-12-20: GitHub corre ~3 de las 24 corridas horarias; de publicacion USGS a deteccion
+          # se medio mediana 4,8 h y p90 13,8 h (40 marcadores, 20-nov a 19-dic). cron-job.org
+          # dispara con modo=vigilar, que pasa por la misma compuerta que el schedule.
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.modo }}" != "vigilar" ]; then
             echo "Dispatch manual -> forzar descarga completa"
             echo "has_new=true" >> "$GITHUB_OUTPUT"
           else
             python scripts/watcher_m2m.py
           fi
       - name: Commitear marcador si avanzo
-        if: steps.watch.outputs.has_new == 'true' && github.event_name != 'workflow_dispatch'
+        if: steps.watch.outputs.has_new == 'true' && (github.event_name != 'workflow_dispatch' || inputs.modo == 'vigilar')
         run: |
           git config user.name "LandsatWatcher"
           git config user.email "watcher@volcano.cl"
