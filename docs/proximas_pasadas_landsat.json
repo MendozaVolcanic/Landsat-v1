@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-22T12:28:35.185177+00:00",
+  "generado_utc": "2026-12-22T19:57:13.975400+00:00",
   "ciclo_dias_por_satelite": 16,
   "ciclo_combinado_aprox_dias": "4-8 (segun solape de path/rows)",
   "latencia_l2": {
@@ -3353,7 +3353,7 @@
       "zona": "Austral",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-22",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
@@ -3370,7 +3370,7 @@
           ]
         },
         "Landsat-9": {
-          "ultima_observacion": "2026-12-13",
+          "ultima_observacion": "2026-12-22",
           "proximas": [
             "2026-12-22",
             "2026-12-29",
