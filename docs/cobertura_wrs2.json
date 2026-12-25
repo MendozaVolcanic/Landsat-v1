@@ -36,8 +36,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232089": 70,
-    "233089": 70
+    "232089": 78,
+    "233089": 77
    }
   },
   "Callaqui": {
@@ -240,8 +240,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232087": 70,
-    "233087": 69
+    "232087": 78,
+    "233087": 76
    }
   },
   "Lonquimay": {
@@ -253,9 +253,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232087": 70,
+    "232087": 78,
     "233086": 4,
-    "233087": 65
+    "233087": 72
    }
   },
   "Maca": {
@@ -458,8 +458,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232087": 70,
-    "233087": 69
+    "232087": 78,
+    "233087": 76
    }
   },
   "Taapaca": {
@@ -506,8 +506,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232083": 70,
-    "233083": 69
+    "232083": 78,
+    "233083": 76
    }
   },
   "Villarrica": {
