@@ -43,6 +43,7 @@ BANDAS_L2 = {
     "swir16": "SR_B6.TIF",
     "swir22": "SR_B7.TIF",
     "lwir11": "ST_B10.TIF",   # Surface Temperature product
+    "qa":     "QA_PIXEL.TIF", # Clasificacion USGS: nube, cirro, nieve, sin dato
 }
 BANDAS_L1 = {
     "blue":   "_B2.TIF",
@@ -51,6 +52,7 @@ BANDAS_L1 = {
     "swir16": "_B6.TIF",
     "swir22": "_B7.TIF",
     "lwir11": "_B10.TIF",     # DN crudo -> radiancia TOA -> temp de brillo
+    "qa":     "QA_PIXEL.TIF",
 }
 BANDAS_NECESARIAS = BANDAS_L2  # back-compat
 

@@ -223,7 +223,7 @@ class M2MClient:
 # LECTURA DE BANDAS (window-read directo a URL M2M)
 # ============================================================
 def leer_banda(asset_href: str, lat: float, lon: float, buffer_km: float,
-               size: int = IMAGE_SIZE):
+               size: int = IMAGE_SIZE, remuestreo=rasterio.enums.Resampling.bilinear):
     """Window-read COG via HTTPS, sin descargar el archivo completo."""
     bbox_wgs84 = get_bbox(lat, lon, buffer_km)
     try:
@@ -234,7 +234,7 @@ def leer_banda(asset_href: str, lat: float, lon: float, buffer_km: float,
             )
             window = src.window(*bbox_crs)
             data = src.read(1, window=window, out_shape=(size, size),
-                            resampling=rasterio.enums.Resampling.bilinear)
+                            resampling=remuestreo)
         return data.astype(np.float32)
     except Exception as e:
         log.warning(f"  Error window-read: {type(e).__name__}: {e}")
@@ -398,6 +398,34 @@ def _colormap_thermal(normalizado):
     rgb[mask2, 1] = ((1 - t) * 255).astype(np.uint8)
     rgb[mask2, 2] = 0
     return rgb
+
+
+# ============================================================
+# MASCARA DE NUBE (QA_PIXEL)
+# ============================================================
+# La consume change_analysis.py de Copernicus-v1. Reconocer la nube por el color
+# de la termica no funciona: su paleta no tiene blanco.
+NUBE_DESPEJADO, NUBE_NUBE, NUBE_CIRRO, NUBE_SIN_DATO = 0, 1, 2, 255
+MAX_NUBE_ATRASADAS_POR_VOLCAN = 5   # tope por corrida para completar imagenes viejas
+
+
+def qa_a_nube(qa):
+    """QA_PIXEL Collection 2 (bits) -> 0 despejado, 1 nube, 2 cirro, 255 sin dato."""
+    qa = np.asarray(qa).astype(np.uint16)
+    salida = np.zeros(qa.shape, np.uint8)
+    salida[(qa & (1 << 2)) > 0] = NUBE_CIRRO
+    salida[(qa & ((1 << 1) | (1 << 3))) > 0] = NUBE_NUBE     # dilatada o nube
+    salida[(qa & 1) > 0] = NUBE_SIN_DATO
+    return salida
+
+
+def guardar_nube(url, lat, lon, buffer_km, ruta) -> bool:
+    # Vecino mas cercano: interpolar una mascara de bits inventa clases.
+    qa = leer_banda(url, lat, lon, buffer_km, remuestreo=rasterio.enums.Resampling.nearest)
+    if qa is None:
+        return False
+    Image.fromarray(qa_a_nube(qa)).save(ruta, "PNG", optimize=True)
+    return True
 
 
 # ============================================================
@@ -589,10 +617,23 @@ def procesar_volcan(nombre: str, datos: dict, client: M2MClient,
 
     have = niveles_actuales(nombre)   # fecha -> nivel que ya tenemos en disco
     nuevas = []
+    atrasadas = MAX_NUBE_ATRASADAS_POR_VOLCAN
 
     for fecha in sorted(best.keys(), reverse=True):
         esc, nivel = best[fecha]
         cur = have.get(fecha)
+        ruta_nube = get_image_path(nombre, fecha, "NUBE")
+        if cur == nivel and not sobrescribir and atrasadas > 0 and not os.path.isfile(ruta_nube):
+            # Imagen ya publicada sin mascara: se completa sin rehacerla.
+            atrasadas -= 1
+            try:
+                url = client.get_band_urls(esc["entityId"], dataset_por_nivel(nivel),
+                                           {"qa": bandas_por_nivel(nivel)["qa"]}).get("qa")
+                if url and guardar_nube(url, lat, lon, buffer_km, ruta_nube):
+                    log.info(f"  Mascara de nube agregada a {fecha}")
+            except Exception as e:
+                log.warning(f"  Mascara de nube {fecha}: {e}")
+            continue
         if cur == "L2" and not sobrescribir:
             continue                 # ya tenemos lo mejor
         if cur == nivel and not sobrescribir:
@@ -614,8 +655,9 @@ def procesar_volcan(nombre: str, datos: dict, client: M2MClient,
         except Exception as e:
             log.error(f"  Error obteniendo band URLs: {e}")
             continue
-        if len(urls) < 6:
-            log.warning(f"  Solo {len(urls)}/6 bandas disponibles, saltando escena")
+        faltan = set(bandas_por_nivel(nivel)) - {"qa"} - set(urls)
+        if faltan:
+            log.warning(f"  Faltan bandas {sorted(faltan)}, saltando escena")
             continue
 
         item = SimpleNamespace(
@@ -642,6 +684,8 @@ def procesar_volcan(nombre: str, datos: dict, client: M2MClient,
         arr_th = generar_thermal(item, lat, lon, buffer_km, nivel, sat)
         if arr_th is not None:
             guardar_png(arr_th, rutas["THERMAL"]); ok.append("THERMAL")
+        if "qa" not in urls or not guardar_nube(urls["qa"], lat, lon, buffer_km, ruta_nube):
+            log.warning(f"  {fecha} queda sin mascara de nube")
 
         if ok:
             actualizar_metadata(nombre, fecha, esc, ok, nivel)
