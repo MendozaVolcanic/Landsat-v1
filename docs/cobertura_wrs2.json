@@ -36,8 +36,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232089": 62,
-    "233089": 63
+    "232089": 70,
+    "233089": 70
    }
   },
   "Callaqui": {
@@ -73,7 +73,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "232091": 62
+    "232091": 70
    }
   },
   "Chaiten": {
@@ -240,8 +240,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232087": 62,
-    "233087": 62
+    "232087": 70,
+    "233087": 69
    }
   },
   "Lonquimay": {
@@ -253,9 +253,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232087": 62,
+    "232087": 70,
     "233086": 4,
-    "233087": 58
+    "233087": 65
    }
   },
   "Maca": {
@@ -269,7 +269,7 @@
    "escenas_por_huella": {
     "232091": 10,
     "232092": 14,
-    "233091": 41
+    "233091": 45
    }
   },
   "Melimoyu": {
@@ -307,9 +307,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232090": 62,
+    "232090": 70,
     "233089": 4,
-    "233090": 58
+    "233090": 65
    }
   },
   "Mocho-Choshuenco": {
@@ -458,8 +458,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232087": 62,
-    "233087": 62
+    "232087": 70,
+    "233087": 69
    }
   },
   "Taapaca": {
