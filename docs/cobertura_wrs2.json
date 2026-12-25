@@ -50,8 +50,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232086": 4,
-    "232087": 58,
-    "233086": 62
+    "232087": 65,
+    "233086": 69
    }
   },
   "Carran - Los Venados": {
@@ -133,7 +133,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "001073": 60
+    "001073": 67
    }
   },
   "Hornopiren": {
@@ -181,7 +181,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "001074": 60
+    "001074": 67
    }
   },
   "Isluga": {
@@ -229,7 +229,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "233076": 65
+    "233076": 72
    }
   },
   "Llaima": {
@@ -379,9 +379,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "001073": 60,
+    "001073": 67,
     "002072": 4,
-    "002073": 11
+    "002073": 12
    }
   },
   "Planchon-Peteroa": {
@@ -482,8 +482,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232085": 62,
-    "233085": 62
+    "232085": 68,
+    "233085": 69
    }
   },
   "Tinguiririca": {
@@ -506,8 +506,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232083": 62,
-    "233083": 62
+    "232083": 70,
+    "233083": 69
    }
   },
   "Villarrica": {
