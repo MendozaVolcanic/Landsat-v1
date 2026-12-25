@@ -23,6 +23,11 @@ on:
         description: 'Volcan especifico (dejar vacio para todos)'
         required: false
         default: ''
+      sobrescribir:
+        description: 'Rehacer imagenes existentes (tras mover un centro). Usar con un volcan'
+        type: boolean
+        required: false
+        default: false
       modo:
         description: 'completo = descarga siempre; vigilar = solo si M2M ve escenas nuevas (lo usa cron-job.org, ver CRON_EXTERNO.md)'
         required: false
@@ -119,10 +124,12 @@ jobs:
         run: |
           DIAS="${{ github.event.inputs.dias || '30' }}"
           VOLCAN="${{ github.event.inputs.volcan || '' }}"
+          SOBRE=""
+          if [ "${{ github.event.inputs.sobrescribir }}" = "true" ]; then SOBRE="--sobrescribir"; fi
           if [ -n "$VOLCAN" ]; then
-            python landsat_downloader.py --dias "$DIAS" --volcan "$VOLCAN"
+            python landsat_downloader.py --dias "$DIAS" --volcan "$VOLCAN" $SOBRE
           else
-            python landsat_downloader.py --dias "$DIAS"
+            python landsat_downloader.py --dias "$DIAS" $SOBRE
           fi
       - name: Generar timelapses automaticos
         run: python timelapse_auto.py

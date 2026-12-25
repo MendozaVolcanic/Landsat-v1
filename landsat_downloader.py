@@ -551,7 +551,7 @@ def generar_json_niveles():
 # ============================================================
 def procesar_volcan(nombre: str, datos: dict, client: M2MClient,
                     fecha_inicio: datetime, fecha_fin: datetime,
-                    presupuesto: list[int]) -> list[str]:
+                    presupuesto: list[int], sobrescribir: bool = False) -> list[str]:
     """presupuesto: lista de 1 elemento, decremento mutable del cap global."""
     lat = datos["lat"]
     lon = datos["lon"]
@@ -593,9 +593,9 @@ def procesar_volcan(nombre: str, datos: dict, client: M2MClient,
     for fecha in sorted(best.keys(), reverse=True):
         esc, nivel = best[fecha]
         cur = have.get(fecha)
-        if cur == "L2":
+        if cur == "L2" and not sobrescribir:
             continue                 # ya tenemos lo mejor
-        if cur == nivel:
+        if cur == nivel and not sobrescribir:
             continue                 # ya tenemos ese nivel (L1==L1, aun sin L2)
         es_upgrade = cur == "L1" and nivel == "L2"
 
@@ -659,6 +659,8 @@ def main():
                         help=f"Dias hacia atras (default {DIAS_ATRAS})")
     parser.add_argument("--volcan", type=str, default="",
                         help="Procesar solo un volcan (vacio = todos)")
+    parser.add_argument("--sobrescribir", action="store_true",
+                        help="Rehacer imagenes que ya existen (tras mover un centro o buffer).")
     args = parser.parse_args()
 
     log.info("=" * 60)
@@ -688,7 +690,8 @@ def main():
             log.info(f"[{i}/{len(volcanes)}] {nombre}")
             try:
                 nuevas = procesar_volcan(nombre, datos, client,
-                                         fecha_inicio, fecha_fin, presupuesto)
+                                         fecha_inicio, fecha_fin, presupuesto,
+                                         args.sobrescribir)
                 if nuevas:
                     nuevas_por_volcan[nombre] = nuevas
                 limpiar_imagenes_antiguas(nombre)
