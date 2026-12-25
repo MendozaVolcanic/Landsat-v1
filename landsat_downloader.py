@@ -658,7 +658,7 @@ def main():
     parser.add_argument("--dias", type=int, default=DIAS_ATRAS,
                         help=f"Dias hacia atras (default {DIAS_ATRAS})")
     parser.add_argument("--volcan", type=str, default="",
-                        help="Procesar solo un volcan (vacio = todos)")
+                        help="Procesar solo estos volcanes, separados por coma (vacio = todos)")
     parser.add_argument("--sobrescribir", action="store_true",
                         help="Rehacer imagenes que ya existen (tras mover un centro o buffer).")
     args = parser.parse_args()
@@ -677,9 +677,11 @@ def main():
     try:
         volcanes = get_active_volcanoes()
         if args.volcan:
-            if args.volcan not in volcanes:
-                raise SystemExit(f"Volcan '{args.volcan}' no esta en VOLCANES activos.")
-            volcanes = {args.volcan: volcanes[args.volcan]}
+            pedidos = [v.strip() for v in args.volcan.split(",") if v.strip()]
+            malos = [v for v in pedidos if v not in volcanes]
+            if malos or not pedidos:
+                raise SystemExit(f"Volcan(es) {malos or args.volcan!r} no esta(n) en VOLCANES activos.")
+            volcanes = {v: volcanes[v] for v in pedidos}
 
         log.info(f"Volcanes a procesar: {len(volcanes)}")
         presupuesto = [MAX_ESCENAS_POR_RUN]

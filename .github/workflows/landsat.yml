@@ -20,11 +20,11 @@ on:
         required: false
         default: '30'
       volcan:
-        description: 'Volcan especifico (dejar vacio para todos)'
+        description: 'Volcanes separados por coma (dejar vacio para todos)'
         required: false
         default: ''
       sobrescribir:
-        description: 'Rehacer imagenes existentes (tras mover un centro). Usar con un volcan'
+        description: 'Rehacer imagenes existentes (tras mover un centro). Tope: 200 escenas por corrida'
         type: boolean
         required: false
         default: false
