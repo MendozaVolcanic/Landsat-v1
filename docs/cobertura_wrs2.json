@@ -50,8 +50,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232086": 4,
-    "232087": 65,
-    "233086": 69
+    "232087": 73,
+    "233086": 76
    }
   },
   "Carran - Los Venados": {
@@ -269,7 +269,7 @@
    "escenas_por_huella": {
     "232091": 10,
     "232092": 14,
-    "233091": 45
+    "233091": 49
    }
   },
   "Melimoyu": {
@@ -379,9 +379,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "001073": 67,
+    "001073": 73,
     "002072": 4,
-    "002073": 12
+    "002073": 13
    }
   },
   "Planchon-Peteroa": {
@@ -482,8 +482,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232085": 68,
-    "233085": 69
+    "232085": 73,
+    "233085": 76
    }
   },
   "Tinguiririca": {
