@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-26T14:43:26.560514+00:00",
+  "generado_utc": "2026-12-26T19:26:40.447202+00:00",
   "ciclo_dias_por_satelite": 16,
   "ciclo_combinado_aprox_dias": "4-8 (segun solape de path/rows)",
   "latencia_l2": {
@@ -19,11 +19,11 @@
       "zona": "Norte",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-18",
+      "ultima_imagen": "2026-12-26",
       "revisita_mediana_d": 8,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-10",
+          "ultima_observacion": "2026-12-26",
           "proximas": [
             "2026-12-26",
             "2027-01-11",
@@ -80,11 +80,11 @@
       "zona": "Norte",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-19",
+      "ultima_imagen": "2026-12-26",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-19",
+          "ultima_observacion": "2026-12-26",
           "proximas": [
             "2026-12-26",
             "2027-01-04",
