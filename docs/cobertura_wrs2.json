@@ -73,7 +73,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "232091": 71
+    "232091": 72
    }
   },
   "Chaiten": {
@@ -156,7 +156,7 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "231092": 58,
+    "231092": 59,
     "232092": 60
    }
   },
@@ -281,7 +281,7 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232091": 63,
+    "232091": 64,
     "233090": 3,
     "233091": 61
    }
@@ -294,7 +294,7 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232091": 63,
+    "232091": 64,
     "233091": 64
    }
   },
