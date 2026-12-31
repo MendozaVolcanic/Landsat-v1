@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-28T19:45:14.330852+00:00",
+  "generado_utc": "2026-12-31T01:26:08.752836+00:00",
   "ciclo_dias_por_satelite": 16,
   "ciclo_combinado_aprox_dias": "4-8 (segun solape de path/rows)",
   "latencia_l2": {
@@ -63,6 +63,12 @@
         {
           "fecha": "2027-01-27",
           "sat": "Landsat-8",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-04",
+          "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
         }
@@ -310,16 +316,16 @@
       "zona": "Norte",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-20",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 8,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-12",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-13",
             "2027-01-29",
-            "2027-02-14"
+            "2027-02-14",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
@@ -333,12 +339,6 @@
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -371,20 +371,20 @@
       "zona": "Norte",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-20",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 8,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-12",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-04",
             "2027-01-13",
             "2027-01-20",
             "2027-01-29",
             "2027-02-05",
             "2027-02-14",
-            "2027-02-21"
+            "2027-02-21",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
@@ -398,12 +398,6 @@
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-04",
           "sat": "Landsat-8",
@@ -448,16 +442,16 @@
       "zona": "Norte",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-20",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 8,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-12",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-13",
             "2027-01-29",
-            "2027-02-14"
+            "2027-02-14",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
@@ -471,12 +465,6 @@
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -509,49 +497,37 @@
       "zona": "Centro",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -608,49 +584,37 @@
       "zona": "Centro",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -707,49 +671,37 @@
       "zona": "Centro",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -806,49 +758,37 @@
       "zona": "Centro",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -905,49 +845,37 @@
       "zona": "Centro",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -1004,49 +932,37 @@
       "zona": "Centro",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -1103,49 +1019,37 @@
       "zona": "Centro",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -1202,49 +1106,37 @@
       "zona": "Centro",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-20",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-12",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -1301,16 +1193,16 @@
       "zona": "Centro",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-20",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 8,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-12",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-13",
             "2027-01-29",
-            "2027-02-14"
+            "2027-02-14",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
@@ -1324,12 +1216,6 @@
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -1362,49 +1248,37 @@
       "zona": "Sur",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -1461,49 +1335,37 @@
       "zona": "Sur",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -1560,49 +1422,37 @@
       "zona": "Sur",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -1659,49 +1509,37 @@
       "zona": "Sur",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -1758,49 +1596,37 @@
       "zona": "Sur",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -1857,49 +1683,37 @@
       "zona": "Sur",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -1956,49 +1770,37 @@
       "zona": "Sur",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -2055,49 +1857,37 @@
       "zona": "Sur",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -2169,20 +1959,14 @@
         "Landsat-9": {
           "ultima_observacion": "2026-12-13",
           "proximas": [
-            "2026-12-29",
             "2027-01-14",
             "2027-01-30",
-            "2027-02-15"
+            "2027-02-15",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-06",
           "sat": "Landsat-8",
@@ -2215,49 +1999,37 @@
       "zona": "Sur",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -2314,49 +2086,37 @@
       "zona": "Sur",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -2413,49 +2173,37 @@
       "zona": "Sur",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -2512,49 +2260,37 @@
       "zona": "Sur",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -2611,49 +2347,37 @@
       "zona": "Austral",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -2710,49 +2434,37 @@
       "zona": "Austral",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -2809,49 +2521,37 @@
       "zona": "Austral",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -2908,49 +2608,37 @@
       "zona": "Austral",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -3007,49 +2695,37 @@
       "zona": "Austral",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -3106,49 +2782,37 @@
       "zona": "Austral",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -3205,49 +2869,37 @@
       "zona": "Austral",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -3304,49 +2956,37 @@
       "zona": "Austral",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -3403,49 +3043,37 @@
       "zona": "Austral",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -3502,49 +3130,37 @@
       "zona": "Austral",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-20",
           "proximas": [
-            "2026-12-29",
             "2027-01-05",
             "2027-01-14",
             "2027-01-21",
             "2027-01-30",
             "2027-02-06",
             "2027-02-15",
-            "2027-02-22"
+            "2027-02-22",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -3616,20 +3232,14 @@
         "Landsat-9": {
           "ultima_observacion": "2026-12-13",
           "proximas": [
-            "2026-12-29",
             "2027-01-14",
             "2027-01-30",
-            "2027-02-15"
+            "2027-02-15",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-06",
           "sat": "Landsat-8",
@@ -3662,20 +3272,20 @@
       "zona": "Austral",
       "hora_utc_estimada": "14:45",
       "hora_chile_estimada": "11:45",
-      "ultima_imagen": "2026-12-21",
+      "ultima_imagen": "2026-12-28",
       "revisita_mediana_d": 7,
       "satelites": {
         "Landsat-8": {
-          "ultima_observacion": "2026-12-21",
+          "ultima_observacion": "2026-12-28",
           "proximas": [
-            "2026-12-28",
             "2027-01-06",
             "2027-01-13",
             "2027-01-22",
             "2027-01-29",
             "2027-02-07",
             "2027-02-14",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-02"
           ]
         },
         "Landsat-9": {
@@ -3689,12 +3299,6 @@
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-28",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-05",
           "sat": "Landsat-9",
@@ -3745,43 +3349,31 @@
         "Landsat-8": {
           "ultima_observacion": "2026-12-21",
           "proximas": [
-            "2026-12-30",
             "2027-01-06",
             "2027-01-15",
             "2027-01-22",
             "2027-01-31",
             "2027-02-07",
             "2027-02-16",
-            "2027-02-23"
+            "2027-02-23",
+            "2027-03-04"
           ]
         },
         "Landsat-9": {
           "ultima_observacion": "2026-12-22",
           "proximas": [
-            "2026-12-29",
             "2027-01-07",
             "2027-01-14",
             "2027-01-23",
             "2027-01-30",
             "2027-02-08",
             "2027-02-15",
-            "2027-02-24"
+            "2027-02-24",
+            "2027-03-03"
           ]
         }
       },
       "proxima_combinada": [
-        {
-          "fecha": "2026-12-29",
-          "sat": "Landsat-9",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
-        {
-          "fecha": "2026-12-30",
-          "sat": "Landsat-8",
-          "confianza": "alta",
-          "hora_chile": "11:45"
-        },
         {
           "fecha": "2027-01-06",
           "sat": "Landsat-8",

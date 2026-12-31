@@ -12,8 +12,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232088": 4,
-    "232089": 58,
-    "233088": 62
+    "232089": 59,
+    "233088": 64
    }
   },
   "Antuco": {
@@ -24,8 +24,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232086": 62,
-    "233086": 62
+    "232086": 63,
+    "233086": 64
    }
   },
   "Calbuco": {
@@ -36,8 +36,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232089": 78,
-    "233089": 77
+    "232089": 79,
+    "233089": 79
    }
   },
   "Callaqui": {
@@ -50,8 +50,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232086": 4,
-    "232087": 73,
-    "233086": 76
+    "232087": 74,
+    "233086": 78
    }
   },
   "Carran - Los Venados": {
@@ -62,8 +62,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232088": 62,
-    "233088": 62
+    "232088": 63,
+    "233088": 64
    }
   },
   "Cay": {
@@ -73,7 +73,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "232091": 70
+    "232091": 71
    }
   },
   "Chaiten": {
@@ -84,8 +84,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232090": 62,
-    "233090": 62
+    "232090": 63,
+    "233090": 64
    }
   },
   "Copahue": {
@@ -96,8 +96,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232086": 62,
-    "233086": 62
+    "232086": 63,
+    "233086": 64
    }
   },
   "Corcovado": {
@@ -108,8 +108,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232090": 62,
-    "233090": 62
+    "232090": 63,
+    "233090": 64
    }
   },
   "Descabezado Grande": {
@@ -121,9 +121,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232085": 62,
+    "232085": 63,
     "233084": 4,
-    "233085": 58
+    "233085": 60
    }
   },
   "Guallatiri": {
@@ -133,7 +133,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "001073": 69
+    "001073": 70
    }
   },
   "Hornopiren": {
@@ -144,8 +144,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232089": 62,
-    "233089": 62
+    "232089": 63,
+    "233089": 64
    }
   },
   "Hudson": {
@@ -156,8 +156,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "231092": 57,
-    "232092": 58
+    "231092": 58,
+    "232092": 59
    }
   },
   "Huequi": {
@@ -170,8 +170,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232089": 5,
-    "232090": 57,
-    "233089": 62
+    "232090": 58,
+    "233089": 64
    }
   },
   "Irruputuncu": {
@@ -181,7 +181,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "001074": 69
+    "001074": 70
    }
   },
   "Isluga": {
@@ -191,7 +191,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "001073": 62
+    "001073": 63
    }
   },
   "Laguna del Maule": {
@@ -202,8 +202,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232085": 62,
-    "233085": 62
+    "232085": 63,
+    "233085": 64
    }
   },
   "Lanin": {
@@ -217,7 +217,7 @@
    "revisita_dias_nominal": 2.0,
    "escenas_por_huella": {
     "232087": 5,
-    "232088": 57,
+    "232088": 58,
     "233087": 25,
     "233088": 8
    }
@@ -229,7 +229,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "233076": 72
+    "233076": 74
    }
   },
   "Llaima": {
@@ -240,8 +240,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232087": 78,
-    "233087": 76
+    "232087": 79,
+    "233087": 78
    }
   },
   "Lonquimay": {
@@ -253,9 +253,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232087": 78,
+    "232087": 79,
     "233086": 4,
-    "233087": 72
+    "233087": 74
    }
   },
   "Maca": {
@@ -269,7 +269,7 @@
    "escenas_por_huella": {
     "232091": 10,
     "232092": 14,
-    "233091": 49
+    "233091": 51
    }
   },
   "Melimoyu": {
@@ -281,9 +281,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232091": 62,
+    "232091": 63,
     "233090": 3,
-    "233091": 59
+    "233091": 61
    }
   },
   "Mentolat": {
@@ -294,8 +294,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232091": 62,
-    "233091": 62
+    "232091": 63,
+    "233091": 64
    }
   },
   "Michinmahuida": {
@@ -307,9 +307,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232090": 70,
+    "232090": 71,
     "233089": 4,
-    "233090": 65
+    "233090": 67
    }
   },
   "Mocho-Choshuenco": {
@@ -320,8 +320,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232088": 62,
-    "233088": 62
+    "232088": 63,
+    "233088": 64
    }
   },
   "Nevado de Longavi": {
@@ -333,7 +333,7 @@
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
     "232085": 29,
-    "233085": 62
+    "233085": 64
    }
   },
   "Nevados de Chillan": {
@@ -343,7 +343,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "233086": 34
+    "233086": 36
    }
   },
   "Ollague": {
@@ -353,7 +353,7 @@
    "n_huellas": 1,
    "revisita_dias_nominal": 8.0,
    "escenas_por_huella": {
-    "233075": 62
+    "233075": 64
    }
   },
   "Osorno": {
@@ -365,9 +365,9 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "232089": 62,
+    "232089": 63,
     "233088": 4,
-    "233089": 58
+    "233089": 60
    }
   },
   "Parinacota": {
@@ -379,7 +379,7 @@
    "n_huellas": 3,
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
-    "001073": 75,
+    "001073": 76,
     "002072": 4,
     "002073": 14
    }
@@ -394,8 +394,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232084": 4,
-    "232085": 58,
-    "233084": 62
+    "232085": 59,
+    "233084": 64
    }
   },
   "Puyehue - Cordon Caulle": {
@@ -406,8 +406,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232088": 62,
-    "233088": 62
+    "232088": 63,
+    "233088": 64
    }
   },
   "Quetrupillan": {
@@ -420,8 +420,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232087": 5,
-    "232088": 57,
-    "233087": 62
+    "232088": 58,
+    "233087": 64
    }
   },
   "San Jose": {
@@ -434,8 +434,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232083": 6,
-    "232084": 56,
-    "233083": 62
+    "232084": 57,
+    "233083": 64
    }
   },
   "San Pedro": {
@@ -447,7 +447,7 @@
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
     "001075": 6,
-    "233075": 62
+    "233075": 64
    }
   },
   "Sollipulli": {
@@ -458,8 +458,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232087": 78,
-    "233087": 76
+    "232087": 79,
+    "233087": 78
    }
   },
   "Taapaca": {
@@ -482,8 +482,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232085": 73,
-    "233085": 76
+    "232085": 74,
+    "233085": 78
    }
   },
   "Tinguiririca": {
@@ -494,8 +494,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232084": 62,
-    "233084": 62
+    "232084": 63,
+    "233084": 64
    }
   },
   "Tupungatito": {
@@ -506,8 +506,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232083": 78,
-    "233083": 76
+    "232083": 79,
+    "233083": 78
    }
   },
   "Villarrica": {
@@ -520,8 +520,8 @@
    "revisita_dias_nominal": 2.7,
    "escenas_por_huella": {
     "232087": 3,
-    "232088": 58,
-    "233087": 61
+    "232088": 59,
+    "233087": 63
    }
   },
   "Yate": {
@@ -532,8 +532,8 @@
    "n_huellas": 2,
    "revisita_dias_nominal": 4.0,
    "escenas_por_huella": {
-    "232089": 62,
-    "233089": 62
+    "232089": 63,
+    "233089": 64
    }
   }
  }
