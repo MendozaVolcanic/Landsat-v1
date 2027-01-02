@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2027-01-01T18:49:00.397881+00:00",
+  "generado_utc": "2027-01-02T15:06:22.890597+00:00",
   "ciclo_dias_por_satelite": 16,
   "ciclo_combinado_aprox_dias": "4-8 (segun solape de path/rows)",
   "latencia_l2": {
@@ -386,6 +386,12 @@
           "sat": "Landsat-8",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -463,6 +469,12 @@
           "sat": "Landsat-8",
           "confianza": "baja",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -516,6 +528,12 @@
         {
           "fecha": "2027-01-29",
           "sat": "Landsat-8",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
         }
@@ -602,6 +620,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -692,6 +716,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -776,6 +806,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -866,6 +902,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -950,6 +992,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -1040,6 +1088,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -1124,6 +1178,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -1214,6 +1274,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -1267,6 +1333,12 @@
         {
           "fecha": "2027-01-29",
           "sat": "Landsat-8",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
         }
@@ -1353,6 +1425,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -1443,6 +1521,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -1527,6 +1611,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -1617,6 +1707,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -1701,6 +1797,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -1791,6 +1893,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -1878,6 +1986,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -1962,6 +2076,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -2107,6 +2227,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -2191,6 +2317,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -2281,6 +2413,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -2365,6 +2503,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -2455,6 +2599,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -2539,6 +2689,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -2629,6 +2785,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -2713,6 +2875,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -2803,6 +2971,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -2887,6 +3061,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -2977,6 +3157,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -3061,6 +3247,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -3151,6 +3343,12 @@
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
         }
       ]
     },
@@ -3235,6 +3433,12 @@
         },
         {
           "fecha": "2027-01-30",
+          "sat": "Landsat-9",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
           "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
@@ -3362,6 +3566,12 @@
         {
           "fecha": "2027-01-29",
           "sat": "Landsat-8",
+          "confianza": "alta",
+          "hora_chile": "11:45"
+        },
+        {
+          "fecha": "2027-02-06",
+          "sat": "Landsat-9",
           "confianza": "alta",
           "hora_chile": "11:45"
         }
